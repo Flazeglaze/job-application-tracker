@@ -1,0 +1,7 @@
+applications.db
+*.db
+.venv/
+__pycache__/
+emails/
+*.mbox
+*.eml
