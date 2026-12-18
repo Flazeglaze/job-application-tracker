@@ -10,7 +10,7 @@ SEEK confirmation emails.
 - On Windows, install `tzdata` for the `Pacific/Auckland` time zone:
 
   ```powershell
-  pip install tzdata
+  pip install -r requirements.txt
   ```
 
 ## Run the tracker
