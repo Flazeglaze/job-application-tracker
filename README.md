@@ -25,9 +25,25 @@ The menu lets you add an application, list applications, update a status, and
 view a summary. The database (`applications.db`) is created in the current
 directory the first time the tracker runs.
 
-## Getting SEEK emails
+## Try it with sample emails
 
-In Gmail, search from:noreply@s.seek.co.nz, then either download individual messages as .eml files or export a labelled set with Google Takeout (gives an .mbox file).
+The `sample_emails/` folder has two fictional confirmation emails (no real people or employers), so you can try the importer without a SEEK account:
+
+```
+python import_seek_emails.py sample_emails
+python tracker.py
+```
+
+Choose **2** to list the imported applications. Run the import a second time to see duplicate detection (it will report 0 added).
+
+## Getting your own emails
+
+In Gmail, search `from:noreply@s.seek.co.nz subject:"application was successfully submitted"`, then either:
+
+- open each message and choose **Download message** to save an `.eml` file, or
+- apply a label to the results and export that label with Google Takeout, which gives you an `.mbox` file.
+
+Put the files in a folder (for example `emails/`) and pass that folder or the `.mbox` file to the importer. Don't commit your own emails to GitHub; `.gitignore` excludes them.
 
 ## Import SEEK confirmations
 
