@@ -25,6 +25,10 @@ The menu lets you add an application, list applications, update a status, and
 view a summary. The database (`applications.db`) is created in the current
 directory the first time the tracker runs.
 
+## Getting seek emails
+
+In Gmail, search from:noreply@s.seek.co.nz, then either download individual messages as .eml files or export a labelled set with Google Takeout (gives an .mbox file).
+
 ## Import SEEK confirmations
 
 Pass a mailbox file, a single `.eml` file, or a folder of `.eml` files to the
