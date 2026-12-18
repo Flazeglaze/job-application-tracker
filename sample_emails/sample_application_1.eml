@@ -1,0 +1,22 @@
+From: SEEK Applications <noreply@s.seek.co.nz>
+To: alex.sample@example.com
+Subject: Your application was successfully submitted
+Date: Mon, 02 Nov 2026 21:15:08 +0000
+Message-ID: <sample1@sample.invalid>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+X-Sample: Fictional email for testing import_seek_emails.py. Not a real SEEK message.
+
+Hi Alex,
+Your application for Warehouse Assistant - Day Shift was
+successfully submitted to Example Logistics Ltd.
+Each employer's recruitment process is different, so you might not always hear
+from them.
+
+Warehouse Assistant - Day Shift
+Example Logistics Ltd
+
+Applied on 3 Nov
+
+This is a fictional sample email. It contains no real person, employer or job.

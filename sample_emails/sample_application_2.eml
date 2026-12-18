@@ -1,0 +1,22 @@
+From: SEEK Applications <noreply@s.seek.co.nz>
+To: alex.sample@example.com
+Subject: Your application was successfully submitted
+Date: Thu, 12 Nov 2026 01:42:51 +0000
+Message-ID: <sample2@sample.invalid>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+X-Sample: Fictional email for testing import_seek_emails.py. Not a real SEEK message.
+
+Hi Alex,
+Your application for Junior Data Analyst was
+successfully submitted to Sample Foods Limited.
+Each employer's recruitment process is different, so you might not always hear
+from them.
+
+Junior Data Analyst
+Sample Foods Limited
+
+Applied on 12 Nov
+
+This is a fictional sample email. It contains no real person, employer or job.
