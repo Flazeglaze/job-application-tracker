@@ -7,11 +7,11 @@ SEEK confirmation emails.
 ## Requirements
 
 - Python 3.9 or newer
-- On Windows, install `tzdata` for the `Pacific/Auckland` time zone:
+- Install the dependencies (this includes `tzdata`, which provides the `Pacific/Auckland` time zone on Windows):
 
-  ```powershell
-  pip install -r requirements.txt
-  ```
+```
+pip install -r requirements.txt
+```
 
 ## Run the tracker
 
